@@ -14,7 +14,7 @@ class Category(models.Model):
 
 class Cookie(models.Model):
     name = models.CharField(max_length=50)
-    category = models.ForeignKey(on_delete=models.PROTECT, related_name='cookies')
+    category = models.ForeignKey(Category, on_delete=models.PROTECT, related_name='cookies')
     description = models.TextField(max_length=200)
     price = models.PositiveBigIntegerField()
     image = models.ImageField(upload_to='cookies/')

@@ -1,0 +1,22 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie Shop</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <header>
+        <nav><a href="#home"><span>Home</span></a></nav>
+        <nav><a href="#products"><span>Products</span></a></nav>
+        <nav><a href="#about"><span>About</span></a></nav>
+        <nav><a href="#contact"><span>Contact</span></a></nav>
+    </header>
+    <main>
+        {% block content %}{% endblock content %}
+    </main>
+    <footer></footer>
+</body>
+</html>

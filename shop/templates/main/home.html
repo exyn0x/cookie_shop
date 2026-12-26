@@ -1,5 +1,20 @@
 {% extends "base.html" %}
+{% load static %}
 
 {% block content %}
-    
+    <h1 id="home-page-main-label">Get Our Delicious Cookies!</h1>
+    <div id="home-page-cookie-cards-container">
+        {% for cookie in cookies %}
+            <a href="#cookie">
+                <div class="cookie-card">
+                    <img class="cookie-image" src="{{ cookie.image }}" alt="Cookie Image">
+                    <div class="card-description">
+                        <h3 class="cookie-name">{{ cookie.name }}</h3>
+                        <p class="cookie-price"></p>
+                        <p class="cookie-categiry-name">Category: {{ cookie.category.name }}</p>
+                    </div>
+                </div>
+            </a>
+        {% endfor %}
+    </div>
 {% endblock content %}
